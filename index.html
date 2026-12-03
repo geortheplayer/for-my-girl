@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff1f4">
+  <title>A little love letter for Onka ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-hearts" aria-hidden="true"><span>♡</span><span>✧</span><span>♡</span><span>♡</span><span>✧</span><span>♡</span></div>
+  <main class="card">
+    <div class="brand"><span>✦</span> A LITTLE SOMETHING FOR YOU <span>✦</span></div>
+    <section id="envelope-screen">
+      <p class="eyebrow">SPECIAL DELIVERY</p>
+      <h1 tabindex="-1">For <em data-recipient>Onka</em>,<br>with love.</h1>
+      <p>A little letter, just for you.</p>
+      <button id="open-letter" class="envelope-button" aria-label="Open your love letter">
+        <span class="envelope" aria-hidden="true"><span class="letter"><span>♡</span><i></i><i></i></span><span class="pocket"></span><span class="flap"></span><span class="seal">♥</span></span>
+        <span class="open-label">Tap to open your letter <span>♡</span></span>
+      </button>
+      <p class="small">You've got a little surprise waiting inside.</p>
+    </section>
+    <section id="question-screen" hidden>
+      <div class="round-icon" aria-hidden="true">💌</div>
+      <p class="eyebrow">ONE LITTLE QUESTION</p>
+      <h1 tabindex="-1"><span data-recipient>Onka</span>, will you go on a <em>date</em> with me?</h1>
+      <p>How about a few strikes, a lot of laughs, and some quality time together? I'd love to spend the afternoon with you.</p>
+      <div class="actions"><button class="primary" id="yes">Yes, absolutely! ♡</button><button class="secondary" id="no">Maybe not</button></div>
+      <p class="small" id="signature">Made with a little bit of love.</p>
+    </section>
+    <section id="yes-screen" hidden>
+      <div class="round-icon" aria-hidden="true">🎳</div>
+      <p class="eyebrow">IT'S A DATE!</p>
+      <h1 tabindex="-1">You just made<br>my <em>day!</em></h1>
+      <p>I can't wait to see you, <span data-recipient>Onka</span>. Here's our little plan:</p>
+      <dl class="ticket"><div class="ticket-title"><span>DATE FOR TWO</span><span>♥</span></div><div><dt>🎳 &nbsp; The date</dt><dd id="activity">Bowling</dd></div><div><dt>📅 &nbsp; When</dt><dd id="date">Friday, 4 December 2026</dd></div><div><dt>🕐 &nbsp; Time</dt><dd id="time">1:00 PM</dd></div><div><dt>📍 &nbsp; Where</dt><dd id="venue">Menlyn</dd></div><div class="ticket-bottom">GOOD VIBES • GOOD COMPANY • GOOD LUCK</div></dl>
+      <p>Winner gets bragging rights. 😉<br>See you at 1, beautiful!</p>
+      <a class="whatsapp" id="yes-reply" href="#" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">♡</span> Reply on WhatsApp</a>
+      <p class="small reply-note">Choose a chat and send your reply.</p>
+      <button class="text-button back">Read the letter again</button>
+    </section>
+    <section id="no-screen" hidden>
+      <div class="round-icon" aria-hidden="true">♡</div><p class="eyebrow">NO PRESSURE</p><h1 tabindex="-1">That's <em>okay!</em></h1>
+      <p>Thank you for being honest. I hope this little letter made you smile anyway.</p>
+      <a class="whatsapp" id="no-reply" href="#" target="_blank" rel="noopener noreferrer">Reply on WhatsApp</a>
+      <p class="small reply-note">Choose a chat and send your reply.</p>
+      <button class="text-button back">Read the letter again</button>
+    </section>
+    <footer>♡ &nbsp; A LITTLE LOVE GOES A LONG WAY &nbsp; ♡</footer>
+  </main>
+  <div id="heart-rain" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
